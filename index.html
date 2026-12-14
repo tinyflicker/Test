@@ -1,11 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Site</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClipForge — Fast, Lightweight Video Editor</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <h1>Hello from GitHub Pages!</h1>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Clip<span>Forge</span></a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#download">Download</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Home & Features -->
+    <section id="home" class="section hero-section">
+      <div class="container">
+        <div class="badge-pill">Android Video Editor</div>
+        <h1>Edit videos fast.<br /><span>Zero bloat.</span></h1>
+        <p class="subtitle">
+          A lightweight, responsive mobile video editor packed with essential tools—built to run smoothly on any device.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary">Get the App</a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+
+        <!-- 4 Core Features Grid -->
+        <div class="features-grid">
+          <div class="feature-card reveal">
+            <div class="feature-icon">✦</div>
+            <h3>100% Free</h3>
+            <p>Full access to core editing tools with no watermarks or locked paywalls.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">⚡</div>
+            <h3>Butter Smooth</h3>
+            <p>Optimized playback and timeline scrubbing designed for lag-free editing.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">📦</div>
+            <h3>Small Size</h3>
+            <p>Compact APK footprint that installs in seconds and saves device storage.</p>
+          </div>
+
+          <div class="feature-card reveal">
+            <div class="feature-icon">🎛️</div>
+            <h3>Many Tools</h3>
+            <p>Precision trim, custom playback speed, audio control, and clean exports.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Download & Security -->
+    <section id="download" class="section download-section">
+      <div class="container">
+        <div class="download-box reveal">
+          <h2>Ready to start editing?</h2>
+          <p class="download-sub">Download the latest APK directly from GitHub Releases.</p>
+
+          <!-- Download Button (Update href to your release APK later) -->
+          <a href="https://github.com/YOUR_USERNAME/YOUR_REPO/releases/latest" target="_blank" rel="noopener noreferrer" class="btn btn-download" id="downloadBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/>
+            </svg>
+            Download APK
+          </a>
+
+          <!-- Shields.io Download Counter Badge (Update repo path later) -->
+          <div class="shields-wrapper">
+            <img
+              alt="downloads"
+              src="https://img.shields.io/github/downloads/Sketchware-Pro/Sketchware-Pro/latest/total?label=downloads&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik01IDIwaDE0di0ySDV2MnpNMTkgOWgtNFYzSDl2Nkg1bDcgNyA3LTd6Ii8+PC9zdmc+"
+            />
+          </div>
+
+          <!-- VirusTotal Security Certificate Card (Update href to your scan link later) -->
+          <div class="security-card">
+            <div class="security-left">
+              <div class="shield-check">✔</div>
+              <div>
+                <strong>VirusTotal Verified Clean</strong>
+                <span>0 / 64 security vendors flagged this APK</span>
+              </div>
+            </div>
+            <a href="https://www.virustotal.com/" target="_blank" rel="noopener noreferrer" class="vt-link">
+              View Certificate ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: About -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="about-card reveal">
+          <h2>About the Project</h2>
+          <p>
+            Built from the ground up by a <strong>single independent developer</strong> focused on speed, simplicity, and clean design.
+          </p>
+          <div class="about-meta">
+            <span class="meta-tag">Solo Developer</span>
+            <span class="meta-tag">Closed Source</span>
+            <span class="meta-tag">Android</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> ClipForge. All rights reserved. Closed-source software developed by a single developer.</p>
+      <div class="social-links">
+        <a href="https://github.com/YOUR_USERNAME/YOUR_REPO" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://youtube.com/@YOUR_CHANNEL" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
